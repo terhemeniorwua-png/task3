@@ -20,19 +20,22 @@ let posts = document.querySelector('.posts')
    }
 }
 
+//  let tiltle = ''
 fetchApi().then(res =>{
   
   // res.forEach(response => {
-    let tiltle = ''
+   
    for(let i = 0; i<res.length; i++){
+    // console.log(res[i])
     if(i>=5){
       break
     }
-    tiltle += `
-      <div>${response.title}</div>
+    posts.innerHTML  += `
+      <div>${res[i].title}</div>
     `
    }
-    posts.innerHTML += tiltle
-  // });
+   
+ 
 })
+//  = tiltle
 
