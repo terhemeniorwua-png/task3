@@ -22,12 +22,17 @@ let posts = document.querySelector('.posts')
 
 fetchApi().then(res =>{
   
-  res.forEach(response => {
-    
-    posts.innerHTML += `
+  // res.forEach(response => {
+    let tiltle = ''
+   for(let i = 0; i<res.length; i++){
+    if(i>=5){
+      break
+    }
+    tiltle += `
       <div>${response.title}</div>
     `
-  
-  });
+   }
+    posts.innerHTML += tiltle
+  // });
 })
 

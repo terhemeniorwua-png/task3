@@ -33,4 +33,10 @@ class BankAccount{
         }
         this.amount -= amnt
     }
+       deposit(acct, pin){
+        let user = accounts.find(user => user.accountNum === acct && user.pin === pin)
+        if(!user) return;
+      
+       console.log(this.amount)
+    }
 }
